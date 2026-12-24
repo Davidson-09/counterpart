@@ -1,0 +1,5 @@
+node_modules
+.work
+.counterpart
+*.log
+.DS_Store

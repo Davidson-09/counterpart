@@ -1,0 +1,9 @@
+{
+  "name": "stranger2-ref/home",
+  "fixtures": "",
+  "contract": "generated/stranger2-ref/home/contract.openapi.json",
+  "checkpointsDir": "generated/stranger2-ref/home/checkpoints",
+  "specsDir": "generated/stranger2-ref/home/specs",
+  "start": ["/"],
+  "screens": [{ "route": "/", "name": "home" }]
+}

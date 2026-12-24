@@ -1,0 +1,94 @@
+{
+  "name": "my-app",
+  "root": "/path/to/your/web-app",
+  "fixedNow": "2027-06-15T10:00:00.000Z",
+  "env": {
+    "AUTH_SECRET": "counterpart-local-run-secret",
+    "STRIPE_SECRET_KEY": "sk_test_local_placeholder",
+    "STRIPE_WEBHOOK_SECRET": "whsec_local_placeholder"
+  },
+  "database": {
+    "name": "saas",
+    "migrations": [
+      "lib/db/migrations/0000_soft_the_anarchist.sql"
+    ],
+    "seed": [
+      "INSERT INTO users (id, name, email, password_hash, role, created_at, updated_at) VALUES (1,'Ada Owner','test@test.com','{{bcrypt:admin123}}','owner','2027-06-01 09:00','2027-06-01 09:00'),(2,'Ben Member','ben@example.com','{{bcrypt:admin123}}','member','2027-06-02 09:00','2027-06-02 09:00'),(3,'Cy Other','cy@other.example','{{bcrypt:admin123}}','owner','2027-06-03 09:00','2027-06-03 09:00')",
+      "INSERT INTO teams (id, name, plan_name, subscription_status, created_at, updated_at) VALUES (1,'Test Team','Base','active','2027-06-01 09:00','2027-06-01 09:00'),(2,'Other Team',NULL,NULL,'2027-06-03 09:00','2027-06-03 09:00')",
+      "INSERT INTO team_members (id, user_id, team_id, role, joined_at) VALUES (1,1,1,'owner','2027-06-01 09:00'),(2,2,1,'member','2027-06-02 09:00'),(3,3,2,'owner','2027-06-03 09:00')",
+      "INSERT INTO activity_logs (id, team_id, user_id, action, timestamp, ip_address) VALUES (1,1,1,'SIGN_IN','2027-06-10 08:00','10.0.0.1'),(2,1,2,'SIGN_UP','2027-06-02 09:00','10.0.0.2'),(3,2,3,'SIGN_UP','2027-06-03 09:00','10.0.0.3')"
+    ],
+    "tables": [
+      {
+        "name": "users",
+        "key": "id",
+        "columns": [
+          "id",
+          "name",
+          "email",
+          "role"
+        ]
+      },
+      {
+        "name": "teams",
+        "key": "id",
+        "columns": [
+          "id",
+          "name",
+          "plan_name",
+          "subscription_status"
+        ]
+      },
+      {
+        "name": "team_members",
+        "key": "id"
+      },
+      {
+        "name": "invitations",
+        "key": "id",
+        "columns": [
+          "id",
+          "team_id",
+          "email",
+          "role",
+          "invited_by",
+          "status"
+        ]
+      },
+      {
+        "name": "activity_logs",
+        "key": "id",
+        "columns": [
+          "id",
+          "team_id",
+          "user_id",
+          "action"
+        ]
+      }
+    ]
+  },
+  "login": {
+    "path": "/sign-in",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "button": "sign in",
+    "landsOn": "/dashboard"
+  },
+  "people": [
+    {
+      "slug": "ada",
+      "email": "test@test.com",
+      "password": "admin123"
+    },
+    {
+      "slug": "ben",
+      "email": "ben@example.com",
+      "password": "admin123"
+    },
+    {
+      "slug": "cy",
+      "email": "cy@other.example",
+      "password": "admin123"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "root.open.1",
+  "given": {
+    "fixture": "saas",
+    "now": "2027-06-15T10:00:00.000Z",
+    "as": "ada"
+  },
+  "when": [
+    {
+      "do": {
+        "kind": "open",
+        "route": "/"
+      },
+      "until": {
+        "role": "heading",
+        "name": "Build Your SaaS Faster Than Ever"
+      }
+    }
+  ],
+  "then": {
+    "version": 1,
+    "id": "root.open.1",
+    "steps": [
+      {
+        "action": "open /",
+        "navigation": "stay",
+        "requests": [],
+        "semantic": [
+          {
+            "role": "heading",
+            "name": "Build Your SaaS Faster Than Ever"
+          },
+          {
+            "role": "paragraph",
+            "name": "Launch your SaaS product in record time with our powerful, ready-to-use template. Packed with modern technologies and essential integrations."
+          },
+          {
+            "role": "link",
+            "name": "Deploy your own",
+            "children": [
+              {
+                "role": "button",
+                "name": "Deploy your own"
+              }
+            ]
+          },
+          {
+            "role": "button",
+            "name": "Copy to clipboard"
+          },
+          {
+            "role": "text",
+            "name": "$ git clone https://github.com/nextjs/saas-starter $ pnpm install $ pnpm db:setup $ pnpm db:migrate $ pnpm db:seed $ pnpm dev 🎉"
+          },
+          {
+            "role": "img"
+          },
+          {
+            "role": "heading",
+            "name": "Next.js and React"
+          },
+          {
+            "role": "paragraph",
+            "name": "Leverage the power of modern web technologies for optimal performance and developer experience."
+          },
+          {
+            "role": "heading",
+            "name": "Postgres and Drizzle ORM"
+          },
+          {
+            "role": "paragraph",
+            "name": "Robust database solution with an intuitive ORM for efficient data management and scalability."
+          },
+          {
+            "role": "heading",
+            "name": "Stripe Integration"
+          },
+          {
+            "role": "paragraph",
+            "name": "Seamless payment processing and subscription management with industry-leading Stripe integration."
+          },
+          {
+            "role": "heading",
+            "name": "Ready to launch your SaaS?"
+          },
+          {
+            "role": "paragraph",
+            "name": "Our template provides everything you need to get your SaaS up and running quickly. Don't waste time on boilerplate - focus on what makes your product unique."
+          },
+          {
+            "role": "link",
+            "name": "View the code",
+            "children": [
+              {
+                "role": "button",
+                "name": "View the code"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "dynamic": []
+}

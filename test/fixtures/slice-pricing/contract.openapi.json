@@ -1,0 +1,76 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "stranger2-ref mobile API, pricing",
+    "version": "0.1.0",
+    "description": "Derived from the code the /pricing screen uses."
+  },
+  "servers": [{ "url": "/mobile/v1" }],
+  "security": [{ "bearer": [] }],
+  "x-session-cookie": "session",
+  "paths": {
+    "/auth/token": {
+      "post": {
+        "operationId": "signIn",
+        "x-source": "app/(login)/actions.ts#signIn",
+        "description": "Signs in with email and password and returns the app's own session value as a bearer token; the phone also sends it as the session cookie.",
+        "security": [],
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Credentials" } } } },
+        "responses": {
+          "200": { "description": "Signed in", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Session" } } } },
+          "401": { "description": "Wrong email or password", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } }
+        }
+      }
+    },
+    "/pricing/prices": {
+      "get": {
+        "operationId": "listPrices",
+        "x-source": "lib/payments/stripe.ts#getStripePrices",
+        "description": "Active recurring prices from Stripe. The /pricing page is public on the web, so this is open. The screen picks the Base and Plus prices by product.",
+        "security": [],
+        "responses": {
+          "200": { "description": "The prices", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/PriceList" } } } }
+        }
+      }
+    },
+    "/pricing/products": {
+      "get": {
+        "operationId": "listProducts",
+        "x-source": "lib/payments/stripe.ts#getStripeProducts",
+        "description": "Active products from Stripe. The screen picks the products named Base and Plus. Open, like the web page.",
+        "security": [],
+        "responses": {
+          "200": { "description": "The products", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ProductList" } } } }
+        }
+      }
+    },
+    "/pricing/checkout": {
+      "post": {
+        "operationId": "startCheckout",
+        "x-source": "lib/payments/actions.ts#checkoutAction",
+        "description": "The Get Started button: the web form posts the price id to checkoutAction, which redirects to Stripe checkout. Returns that redirect target instead of following it.",
+        "x-side-effects": ["stripe.checkout.sessions.create { price: priceId, mode: subscription, trial_period_days: 14 }"],
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/CheckoutInput" } } } },
+        "responses": {
+          "200": { "description": "Where the web would redirect to", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/CheckoutRedirect" } } } },
+          "401": { "description": "Not signed in", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": { "bearer": { "type": "http", "scheme": "bearer" } },
+    "schemas": {
+      "Error": { "type": "object", "required": ["error"], "properties": { "error": { "type": "string" } } },
+      "Credentials": { "type": "object", "required": ["email", "password"], "properties": { "email": { "type": "string", "format": "email" }, "password": { "type": "string", "minLength": 8 } } },
+      "Session": { "type": "object", "required": ["token", "user"], "properties": { "token": { "type": "string" }, "user": { "$ref": "#/components/schemas/Account" } } },
+      "Account": { "type": "object", "required": ["id", "name", "email", "role"], "properties": { "id": { "type": "integer" }, "name": { "type": ["string", "null"] }, "email": { "type": "string", "format": "email" }, "role": { "type": "string" } } },
+      "Price": { "type": "object", "required": ["id", "productId", "unitAmount", "currency", "interval", "trialPeriodDays"], "properties": { "id": { "type": "string" }, "productId": { "type": "string" }, "unitAmount": { "type": ["integer", "null"] }, "currency": { "type": "string" }, "interval": { "type": ["string", "null"] }, "trialPeriodDays": { "type": ["integer", "null"] } } },
+      "PriceList": { "type": "object", "required": ["prices"], "properties": { "prices": { "type": "array", "items": { "$ref": "#/components/schemas/Price" } } } },
+      "Product": { "type": "object", "required": ["id", "name", "description", "defaultPriceId"], "properties": { "id": { "type": "string" }, "name": { "type": "string" }, "description": { "type": ["string", "null"] }, "defaultPriceId": { "type": ["string", "null"] } } },
+      "ProductList": { "type": "object", "required": ["products"], "properties": { "products": { "type": "array", "items": { "$ref": "#/components/schemas/Product" } } } },
+      "CheckoutInput": { "type": "object", "required": ["priceId"], "properties": { "priceId": { "type": "string" } } },
+      "CheckoutRedirect": { "type": "object", "required": ["url"], "properties": { "url": { "type": "string" } } }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "pricing.open.1",
+  "given": {
+    "fixture": "saas",
+    "now": "2027-06-15T10:00:00.000Z",
+    "as": "ada"
+  },
+  "when": [
+    {
+      "do": {
+        "kind": "open",
+        "route": "/pricing"
+      },
+      "until": {
+        "role": "heading",
+        "name": "Base"
+      }
+    }
+  ],
+  "then": {
+    "version": 1,
+    "id": "pricing.open.1",
+    "steps": [
+      {
+        "action": "open /pricing",
+        "navigation": "stay",
+        "requests": [],
+        "semantic": [
+          {
+            "role": "heading",
+            "name": "Base"
+          },
+          {
+            "role": "paragraph",
+            "name": "with 7 day free trial"
+          },
+          {
+            "role": "paragraph",
+            "name": "$8 per user / month"
+          },
+          {
+            "role": "list",
+            "children": [
+              {
+                "role": "listitem",
+                "name": "Unlimited Usage"
+              },
+              {
+                "role": "listitem",
+                "name": "Unlimited Workspace Members"
+              },
+              {
+                "role": "listitem",
+                "name": "Email Support"
+              }
+            ]
+          },
+          {
+            "role": "button",
+            "name": "Get Started"
+          },
+          {
+            "role": "heading",
+            "name": "Plus"
+          },
+          {
+            "role": "paragraph",
+            "name": "with 7 day free trial"
+          },
+          {
+            "role": "paragraph",
+            "name": "$12 per user / month"
+          },
+          {
+            "role": "list",
+            "children": [
+              {
+                "role": "listitem",
+                "name": "Everything in Base, and:"
+              },
+              {
+                "role": "listitem",
+                "name": "Early Access to New Features"
+              },
+              {
+                "role": "listitem",
+                "name": "24/7 Support + Slack Access"
+              }
+            ]
+          },
+          {
+            "role": "button",
+            "name": "Get Started"
+          }
+        ]
+      }
+    ]
+  },
+  "dynamic": [
+    "Base"
+  ],
+  "standIns": [
+    "stripe"
+  ]
+}

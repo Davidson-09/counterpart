@@ -1,0 +1,17 @@
+- main:
+  - heading "Performance Appraisal" [level=1]
+  - paragraph: Self-assess your performance for the period
+  - button "Start New Appraisal"
+  - heading "Your Appraisals" [level=2]
+  - table:
+    - rowgroup:
+      - row "Period Date Created Status Actions":
+        - columnheader "Period"
+        - columnheader "Date Created"
+    - rowgroup:
+      - row "2026 Jun 10, 2026 Draft edit":
+        - cell "2026"
+        - cell "Jun 10, 2026"
+        - cell "Draft"
+        - cell "edit":
+          - button "edit"

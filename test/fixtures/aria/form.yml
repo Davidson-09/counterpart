@@ -1,0 +1,9 @@
+- main:
+  - textbox "Overall Feedback" [required]:
+    - /placeholder: What are your general impressions?
+  - row "Leadership & Communication Provides clear direction 15 0 / 15":
+    - cell "0 / 15":
+      - 'spinbutton "Max score: 15"': "0"
+      - text: / 15
+    - cell:
+      - textbox "Specific feedback..."

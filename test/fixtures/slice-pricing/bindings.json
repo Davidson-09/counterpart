@@ -1,0 +1,6 @@
+{
+  "signIn": { "args": ["$body"], "adapter": "signedIn" },
+  "listPrices": { "args": [], "adapter": "prices" },
+  "listProducts": { "args": [], "adapter": "products" },
+  "startCheckout": { "args": ["$body"], "adapter": "checkoutStarted" }
+}

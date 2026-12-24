@@ -1,0 +1,59 @@
+{
+  "name": "counterpart",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "A multi-agent orchestrator for correctly converting web apps to mobile apps.",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "test:fast": "vitest run --exclude test/bff-leave.test.ts --exclude test/explore-leave.test.ts --exclude test/explore.test.ts --exclude test/leave-inputs.test.ts --exclude test/leave-specs.test.ts --exclude test/observer-dialog.test.ts --exclude test/observer-listbox.test.ts --exclude test/observer.test.ts --exclude test/web-ref.test.ts --exclude test/settle.test.ts",
+    "test:web": "vitest run test/bff-leave.test.ts test/explore-leave.test.ts test/explore.test.ts test/leave-inputs.test.ts test/leave-specs.test.ts test/observer-dialog.test.ts test/observer-listbox.test.ts test/observer.test.ts test/web-ref.test.ts test/settle.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "ajv": "^8.20.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@types/pg": "^8.23.1",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7",
+    "@playwright/test": "^1.66.0",
+    "ts-morph": "^28.0.0",
+    "@electric-sql/pglite": "^0.6.3",
+    "tsx": "^4.23.16"
+  },
+  "bin": {
+    "counterpart": "bin/counterpart.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "bin",
+    "src",
+    "scripts",
+    "templates",
+    "skills",
+    "tsconfig.json",
+    "SKILLS.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Davidson-09/counterpart.git"
+  },
+  "keywords": [
+    "mobile",
+    "react-native",
+    "expo",
+    "ai-agents",
+    "orchestrator",
+    "claude-code",
+    "web-to-mobile"
+  ]
+}

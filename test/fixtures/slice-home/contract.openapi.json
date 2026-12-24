@@ -1,0 +1,61 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "saas-starter mobile API, home",
+    "version": "0.1.0",
+    "description": "Derived from the code the / screen uses: a static body, plus the header's user menu."
+  },
+  "servers": [{ "url": "/mobile/v1" }],
+  "security": [{ "bearer": [] }],
+  "x-session-cookie": "session",
+  "paths": {
+    "/auth/token": {
+      "post": {
+        "operationId": "signIn",
+        "x-source": "app/(login)/actions.ts#signIn",
+        "description": "Signs in with email and password and returns the app's own session value as a bearer token; the phone also sends it as the session cookie.",
+        "security": [],
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Credentials" } } } },
+        "responses": {
+          "200": { "description": "Signed in", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Session" } } } },
+          "401": { "description": "Wrong email or password", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } }
+        }
+      }
+    },
+    "/account": {
+      "get": {
+        "operationId": "getAccount",
+        "x-source": "lib/db/queries.ts#getUser",
+        "x-also": ["app/(dashboard)/layout.tsx#UserMenu", "app/api/user/route.ts#GET"],
+        "description": "Who is signed in. The home screen's header shows the account menu when someone is, and Pricing / Sign Up links when no one is.",
+        "responses": {
+          "200": { "description": "The account", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Account" } } } },
+          "401": { "description": "Not signed in", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } }
+        }
+      }
+    },
+    "/auth/sign-out": {
+      "post": {
+        "operationId": "signOut",
+        "x-source": "app/(login)/actions.ts#signOut",
+        "x-also": ["app/(dashboard)/layout.tsx#UserMenu"],
+        "description": "Signs out, as the header menu's Sign out button does.",
+        "x-side-effects": ["activity_logs.insert { team_id, user_id, action: SIGN_OUT }", "session cookie deleted"],
+        "responses": {
+          "200": { "description": "Signed out", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/SignedOut" } } } },
+          "401": { "description": "Not signed in", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": { "bearer": { "type": "http", "scheme": "bearer" } },
+    "schemas": {
+      "Error": { "type": "object", "required": ["error"], "properties": { "error": { "type": "string" } } },
+      "Credentials": { "type": "object", "required": ["email", "password"], "properties": { "email": { "type": "string", "format": "email" }, "password": { "type": "string", "minLength": 8 } } },
+      "Session": { "type": "object", "required": ["token", "user"], "properties": { "token": { "type": "string" }, "user": { "$ref": "#/components/schemas/Account" } } },
+      "Account": { "type": "object", "required": ["id", "name", "email", "role"], "properties": { "id": { "type": "integer" }, "name": { "type": ["string", "null"] }, "email": { "type": "string", "format": "email" }, "role": { "type": "string" } } },
+      "SignedOut": { "type": "object", "required": ["success"], "properties": { "success": { "type": "boolean" } } }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "{{name}}",
+    "slug": "{{slug}}",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "{{slug}}",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.example.{{slug}}" },
+    "android": { "package": "com.example.{{slug}}" },
+    "web": { "bundler": "metro", "output": "single" },
+    "plugins": ["expo-secure-store"]
+  }
+}

@@ -1,0 +1,14 @@
+- main:
+  - navigation "Breadcrumb":
+    - link "My appraisals":
+      - /url: /appraisals
+    - text: / Jane Doe
+  - heading "Jane Doe · 2025 Completed" [level=1]
+  - paragraph: "Engineering · Supervisor: Sam Okafor"
+  - tablist:
+    - tab "Self appraisal" [selected]
+    - tab "Supervisor review"
+  - term: Employee
+  - definition: Jane Doe
+  - list:
+    - listitem: Self appraisal submitted 12 Dec 2025

@@ -1,0 +1,5 @@
+{
+  "signIn": { "args": ["$body"], "adapter": "signedIn" },
+  "getAccount": { "args": [], "adapter": "account" },
+  "signOut": { "args": [], "adapter": "signedOut" }
+}

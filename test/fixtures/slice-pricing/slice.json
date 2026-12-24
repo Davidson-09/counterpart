@@ -1,0 +1,9 @@
+{
+  "name": "stranger2-ref/pricing",
+  "fixtures": "generated/stranger2-ref/pricing/fixtures.json",
+  "contract": "generated/stranger2-ref/pricing/contract.openapi.json",
+  "checkpointsDir": "generated/stranger2-ref/pricing/checkpoints",
+  "specsDir": "generated/stranger2-ref/pricing/specs",
+  "start": ["/pricing"],
+  "tokensCss": ".work/stranger2-ref/app/globals.css"
+}
