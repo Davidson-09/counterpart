@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 984 424" width="984" height="424" role="img" aria-label="One spec is executed by Playwright against the real web app and by the rig against the mobile screens. Each produces a trace of the same shape. The differ compares them in three tiers: data present, semantic tree, and behavior.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1b2620}
+.t{font-size:15px;font-weight:700}.s{font-size:12.5px;font-weight:500;fill:#46544c}
+.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;letter-spacing:.05em;fill:#0a5a42;font-weight:600}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;fill:#1b2620}
+.n{stroke:#1b2620;stroke-width:1.4}.d{stroke-dasharray:6 5}
+.a{stroke:#1b2620;stroke-width:1.6;fill:none}.ag{stroke:#0f7b5a;stroke-width:2;fill:none}.ar{stroke:#c0354a;stroke-width:2;fill:none}
+</style>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1b2620"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7b5a"/></marker>
+<marker id="arrr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0354a"/></marker>
+</defs>
+<rect x="-12" y="-12" width="984" height="424" rx="14" fill="#ffffff"/>
+
+  <rect class="n" x="350" y="12" width="260" height="56" rx="14" fill="#fbefc4"/><text class="t" x="480" y="38" text-anchor="middle">One spec</text><text class="s" x="480" y="56" text-anchor="middle">a journey and its expected result</text>
+  <text class="k" x="40" y="108">WEB SIDE</text><text class="k" x="670" y="108">PHONE SIDE</text>
+  <rect class="n" x="40" y="118" width="250" height="56" rx="12" fill="#dbeaf8"/><text class="t" x="165" y="143" text-anchor="middle">Playwright drives the real app</text><text class="s" x="165" y="162" text-anchor="middle">fake clipboard, fixed clock</text>
+  <rect class="n" x="670" y="118" width="250" height="56" rx="12" fill="#d9f2e6"/><text class="t" x="795" y="143" text-anchor="middle">Rig drives the screens</text><text class="s" x="795" y="162" text-anchor="middle">taps and fills through handlers</text>
+  <path class="a" d="M350 40 H165 V116" marker-end="url(#arr)"/><path class="a" d="M610 40 H795 V116" marker-end="url(#arr)"/>
+  <rect class="n" x="40" y="218" width="250" height="56" rx="12" fill="#fff"/><text class="t" x="165" y="243" text-anchor="middle">Trace (web)</text><text class="s" x="165" y="262" text-anchor="middle">tree · requests · navigation</text>
+  <rect class="n" x="670" y="218" width="250" height="56" rx="12" fill="#fff"/><text class="t" x="795" y="243" text-anchor="middle">Trace (phone)</text><text class="s" x="795" y="262" text-anchor="middle">same shape, same vocabulary</text>
+  <path class="a" d="M165 174 V216" marker-end="url(#arr)"/><path class="a" d="M795 174 V216" marker-end="url(#arr)"/>
+  <rect class="n" x="270" y="316" width="420" height="72" rx="14" fill="#e5e0f7"/><text class="t" x="480" y="340" text-anchor="middle">Differ</text>
+  <text class="m" x="290" y="362">T0 data shown</text><text class="m" x="430" y="362">T1 tree</text><text class="m" x="520" y="362">T2 behavior</text>
+  <path class="a" d="M165 274 V352 H268" marker-end="url(#arr)"/><path class="a" d="M795 274 V352 H692" marker-end="url(#arr)"/>
+</svg>
