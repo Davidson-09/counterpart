@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 984 354" width="984" height="354" role="img" aria-label="Which parts exist for each output target: TypeScript with Expo has everything; Kotlin has the rig, typed client, rules check, date formatting and mutation score but no phone shell or build-skill support; Swift has the rig, typed client and rules check only.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 944 354" width="944" height="354" role="img" aria-label="Which checks exist for each output target: TypeScript and Kotlin have the headless rig, typed server client, rules check, date formatting and mutation score; Swift has the rig, typed client and rules check.">
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1b2620}
 .t{font-size:15px;font-weight:700}.s{font-size:12.5px;font-weight:500;fill:#46544c}
@@ -13,42 +13,33 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <marker id="arrr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0354a"/></marker>
 </defs>
 
-<rect x="-12" y="-12" width="984" height="354" rx="14" fill="#ffffff"/>
-<text class="k" x="20" y="22">WHAT EXISTS FOR EACH OUTPUT TARGET</text>
-<text class="s" x="298.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Headless</text><text class="s" x="298.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">rig</text>
-<text class="s" x="394.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Typed server</text><text class="s" x="394.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">client</text>
-<text class="s" x="490.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Rules</text><text class="s" x="490.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">check</text>
-<text class="s" x="586.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Date</text><text class="s" x="586.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">formatting</text>
-<text class="s" x="682.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Mutation</text><text class="s" x="682.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">score</text>
-<text class="s" x="778.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Phone</text><text class="s" x="778.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">shell</text>
-<text class="s" x="874.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Picked by</text><text class="s" x="874.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">build skill</text>
-<path d="M20 94 H922" stroke="#1b2620" stroke-width="1.6"/>
-<rect x="20" y="100" width="902" height="64" fill="#f4f6f2"/>
-<text class="t" x="34" y="130">TypeScript</text><text class="s" x="34" y="148">Expo shell</text>
-<circle cx="298.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M292.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="394.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M388.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="490.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M484.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="586.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M580.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="682.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M676.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="778.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M772.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="874.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M868.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="t" x="34" y="194">Kotlin</text><text class="s" x="34" y="212">Android Studio's compiler</text>
-<circle cx="298.0" cy="196" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M292.0 196 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="394.0" cy="196" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M388.0 196 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="490.0" cy="196" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M484.0 196 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="586.0" cy="196" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M580.0 196 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="682.0" cy="196" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M676.0 196 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="778.0" cy="196" r="14" fill="#ffffff" stroke="#9aa59e" stroke-width="1.6" stroke-dasharray="4 4"/>
-<circle cx="874.0" cy="196" r="14" fill="#ffffff" stroke="#9aa59e" stroke-width="1.6" stroke-dasharray="4 4"/>
-<rect x="20" y="228" width="902" height="64" fill="#f4f6f2"/>
-<text class="t" x="34" y="258">Swift</text><text class="s" x="34" y="276">Xcode command-line tools</text>
-<circle cx="298.0" cy="260" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M292.0 260 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="394.0" cy="260" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M388.0 260 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="490.0" cy="260" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M484.0 260 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="586.0" cy="260" r="14" fill="#ffffff" stroke="#9aa59e" stroke-width="1.6" stroke-dasharray="4 4"/>
-<circle cx="682.0" cy="260" r="14" fill="#ffffff" stroke="#9aa59e" stroke-width="1.6" stroke-dasharray="4 4"/>
-<circle cx="778.0" cy="260" r="14" fill="#ffffff" stroke="#9aa59e" stroke-width="1.6" stroke-dasharray="4 4"/>
-<circle cx="874.0" cy="260" r="14" fill="#ffffff" stroke="#9aa59e" stroke-width="1.6" stroke-dasharray="4 4"/>
-<path d="M20 292 H922" stroke="#d9ded7" stroke-width="1"/>
-<circle cx="34" cy="312" r="7" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="1.6"/><text class="s" x="48" y="316">built</text><circle cx="110" cy="312" r="7" fill="#fff" stroke="#9aa59e" stroke-width="1.4" stroke-dasharray="3 3"/><text class="s" x="124" y="316">not built yet</text>
-</svg>
+<rect x="-12" y="-12" width="944" height="354" rx="14" fill="#ffffff"/>
+<text class="k" x="20" y="22">WHAT THE CHECKS COVER FOR EACH OUTPUT</text>
+<text class="s" x="315.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Headless</text><text class="s" x="315.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">rig</text>
+<text class="s" x="445.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Typed server</text><text class="s" x="445.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">client</text>
+<text class="s" x="575.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Rules</text><text class="s" x="575.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">check</text>
+<text class="s" x="705.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Date</text><text class="s" x="705.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">formatting</text>
+<text class="s" x="835.0" y="62" text-anchor="middle" style="font-weight:700;fill:#1b2620">Mutation</text><text class="s" x="835.0" y="78" text-anchor="middle" style="font-weight:700;fill:#1b2620">score</text>
+<path d="M20 94 H900" stroke="#1b2620" stroke-width="1.6"/>
+<rect x="20" y="100" width="880" height="64" fill="#f4f6f2"/>
+<text class="t" x="34" y="138">TypeScript</text>
+<circle cx="315.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M309.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="445.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M439.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="575.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M569.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="705.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M699.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="835.0" cy="132" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M829.0 132 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="t" x="34" y="202">Kotlin</text>
+<circle cx="315.0" cy="196" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M309.0 196 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="445.0" cy="196" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M439.0 196 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="575.0" cy="196" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M569.0 196 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="705.0" cy="196" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M699.0 196 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="835.0" cy="196" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M829.0 196 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="228" width="880" height="64" fill="#f4f6f2"/>
+<text class="t" x="34" y="266">Swift</text>
+<circle cx="315.0" cy="260" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M309.0 260 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="445.0" cy="260" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M439.0 260 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="575.0" cy="260" r="14" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="2"/><path d="M569.0 260 l4.5 5 l8 -10" stroke="#0f7b5a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="705.0" cy="260" r="14" fill="#ffffff" stroke="#9aa59e" stroke-width="1.6" stroke-dasharray="4 4"/>
+<circle cx="835.0" cy="260" r="14" fill="#ffffff" stroke="#9aa59e" stroke-width="1.6" stroke-dasharray="4 4"/>
+<path d="M20 292 H900" stroke="#d9ded7" stroke-width="1"/>
+<circle cx="34" cy="312" r="7" fill="#d9f2e6" stroke="#0f7b5a" stroke-width="1.6"/><text class="s" x="48" y="316">built</text><circle cx="110" cy="312" r="7" fill="#fff" stroke="#9aa59e" stroke-width="1.4" stroke-dasharray="3 3"/><text class="s" x="124" y="316">not built yet</text></svg>

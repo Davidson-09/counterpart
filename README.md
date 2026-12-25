@@ -22,7 +22,7 @@ Recording twice is the cheapest way to tell behavior (keep it) from noise such a
 
 A screen never touches the clock, the network, a UI library or a device API. It reaches the world only through one small object, so the same screen behaves identically on a phone and in the headless rig.
 
-<p align="center"><img src="docs/img/screen-protocol.svg" alt="A screen reaches the outside world only through ScreenContext. A platform shell draws it on a phone and the headless rig drives the same screen in tests. A lint rule bans clocks, network calls, UI libraries and device APIs inside screens." width="100%"></p>
+<p align="center"><img src="docs/img/screen-protocol.svg" alt="A screen reaches the outside world only through ScreenContext. The mobile app draws it on a phone and the headless rig drives the same screen in tests. A lint rule bans clocks, network calls, UI libraries and device APIs inside screens." width="100%"></p>
 
 ## One spec, two executions, three tiers
 
@@ -57,20 +57,18 @@ A dropped connection or a busy service is not the agent's fault: the task is giv
 
 <p align="center"><img src="docs/img/merge.svg" alt="Each green slice is built in its own workspace and merged into the main checkout as its own commit, followed by an assembly commit. A clash stops with a merge conflict banner and exit code 4, leaving the main checkout untouched." width="100%"></p>
 
-## Output targets: what exists today
+## Output targets
 
-The output is the user's choice, and a target only needs a rig that runs screens without a device and a shell that draws them on a phone. How far each target has got is uneven, and this chart says exactly where:
+The output is the user's choice. A target only needs a rig that can run its screens without a device, so the same specs and checks apply whichever framework you pick. This chart shows which checks each target's rig has today:
 
-<p align="center"><img src="docs/img/targets.svg" alt="TypeScript with an Expo shell has every part. Kotlin has the rig, typed client, rules check, date formatting and mutation score but no phone shell and is not yet an output the build skill offers. Swift has the rig, typed client and rules check only." width="100%"></p>
-
-A Kotlin or Swift screen can pass every check and still have no real phone shell behind it, so a green check there means "matches the web app on the rig", not "runs on a phone".
+<p align="center"><img src="docs/img/targets.svg" alt="TypeScript and Kotlin have the headless rig, typed server client, rules check, date formatting and mutation score. Swift has the rig, typed client and rules check." width="86%"></p>
 
 ## Status
 
 Early and honest. Counterpart has converted the home, pricing and dashboard screens of the public [nextjs/saas-starter](https://github.com/nextjs/saas-starter) app end to end with Claude Code, merged them and assembled an Expo app.
 
 - **Works on:** Next.js apps (app router) with their own Postgres database.
-- **Not yet:** apps on Supabase, MongoDB or MySQL; a Kotlin or Swift phone shell; choosing Kotlin or Swift as the build skill's output; Codex and Gemini as agents (only Claude Code has been run); phone-only actions such as vibration or fingerprint, which have no web twin to record.
+- **Not yet:** apps on Supabase, MongoDB or MySQL; Codex and Gemini as agents (only Claude Code has been run); phone-only actions such as vibration or fingerprint, which have no web twin to record.
 
 ## Quick start
 
