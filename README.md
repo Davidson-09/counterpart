@@ -63,13 +63,6 @@ The output is the user's choice. A target only needs a rig that can run its scre
 
 <p align="center"><img src="docs/img/targets.svg" alt="TypeScript and Kotlin have the headless rig, typed server client, rules check, date formatting and mutation score. Swift has the rig, typed client and rules check." width="86%"></p>
 
-## Status
-
-Early and honest. Counterpart has converted the home, pricing and dashboard screens of the public [nextjs/saas-starter](https://github.com/nextjs/saas-starter) app end to end with Claude Code, merged them and assembled an Expo app.
-
-- **Works on:** Next.js apps (app router) with their own Postgres database.
-- **Not yet:** apps on Supabase, MongoDB or MySQL; Codex and Gemini as agents (only Claude Code has been run); phone-only actions such as vibration or fingerprint, which have no web twin to record.
-
 ## Quick start
 
 Counterpart is run by your AI coding tool through two skills.
